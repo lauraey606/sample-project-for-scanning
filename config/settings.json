@@ -1,0 +1,14 @@
+{
+  "app_name": "Sample Project",
+  "version": "1.0.0",
+  "debug": true,
+  "database": {
+    "host": "prod-db.company.com",
+    "port": 5432,
+    "password": "supersecretpassword"
+  },
+  "api_keys": {
+    "stripe": "sk_live_realkey123",
+    "sendgrid": "SG.realkey456"
+  }
+}

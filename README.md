@@ -1,2 +1,9 @@
-# sample-project-for-scanning
-Prototype repo to test production readiness scanning - contains intentional issues for detection
+# Sample Project
+
+This is a sample project.
+
+## Installation
+
+Run the code.
+
+<!-- ISSUES: Missing sections like Usage, Contributing, License, Contact -->
